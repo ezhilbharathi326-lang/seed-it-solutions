@@ -13,8 +13,21 @@
       ],
       "folderPath": "Problems/Level-1/Math/Q0.1-print-formatted-welcome-message",
       "lastSolvedAt": "2026-12-16T10:38:23.560Z"
+    },
+    "Q0.56": {
+      "questionId": "Q0.56",
+      "title": "Sum of Factorials from 1 to N",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.56-sum-of-factorials-from-1-to-n",
+      "lastSolvedAt": "2026-12-19T16:32:05.526Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-16T10:38:23.560Z"
+  "lastSynced": "2026-12-19T16:32:05.526Z"
 }
