@@ -39,8 +39,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.59-check-power-of-two",
       "lastSolvedAt": "2026-12-19T16:33:08.562Z"
+    },
+    "Q0.76": {
+      "questionId": "Q0.76",
+      "title": "Consecutive Number Triangle Pattern",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.76-consecutive-number-triangle-pattern",
+      "lastSolvedAt": "2026-12-22T13:44:58.968Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-19T16:33:08.562Z"
+  "lastSynced": "2026-12-22T13:44:58.968Z"
 }
