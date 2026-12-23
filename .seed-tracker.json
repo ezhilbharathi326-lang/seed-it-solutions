@@ -66,9 +66,9 @@
       "folderPath": "Problems/Level-1/General/Q0.77-reverse-number-triangle-pattern",
       "lastSolvedAt": "2026-12-22T13:46:08.876Z"
     },
-    "Q0.148": {
-      "questionId": "Q0.148",
-      "title": "Descending Consecutive Sequence from Total Sum",
+    "Q0.152": {
+      "questionId": "Q0.152",
+      "title": "Average of Array Elements",
       "level": 1,
       "category": "General",
       "difficulty": "Easy",
@@ -76,10 +76,10 @@
       "languages": [
         "java"
       ],
-      "folderPath": "Problems/Level-1/General/Q0.148-descending-consecutive-sequence-from-total-sum",
-      "lastSolvedAt": "2026-12-23T13:06:33.920Z"
+      "folderPath": "Problems/Level-1/General/Q0.152-average-of-array-elements",
+      "lastSolvedAt": "2026-12-23T13:06:35.137Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-23T13:06:33.920Z"
+  "lastSynced": "2026-12-23T13:06:35.137Z"
 }
