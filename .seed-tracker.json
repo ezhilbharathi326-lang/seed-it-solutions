@@ -92,9 +92,9 @@
       "folderPath": "Problems/Level-1/General/Q0.148-descending-consecutive-sequence-from-total-sum",
       "lastSolvedAt": "2026-12-23T15:32:53.712Z"
     },
-    "Q0.268": {
-      "questionId": "Q0.268",
-      "title": "Swap First and Last Words in Sentence",
+    "Q0.269": {
+      "questionId": "Q0.269",
+      "title": "Most Frequent Character in String",
       "level": 1,
       "category": "General",
       "difficulty": "Easy",
@@ -102,10 +102,10 @@
       "languages": [
         "java"
       ],
-      "folderPath": "Problems/Level-1/General/Q0.268-swap-first-and-last-words-in-sentence",
-      "lastSolvedAt": "2026-12-24T13:18:51.326Z"
+      "folderPath": "Problems/Level-1/General/Q0.269-most-frequent-character-in-string",
+      "lastSolvedAt": "2026-12-24T13:18:52.570Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-24T13:18:51.326Z"
+  "lastSynced": "2026-12-24T13:18:52.570Z"
 }
