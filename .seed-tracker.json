@@ -143,8 +143,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.180-reverse-an-integer",
       "lastSolvedAt": "2026-12-25T11:13:34.342Z"
+    },
+    "Q0.177": {
+      "questionId": "Q0.177",
+      "title": "Print First and Last Digits of a Number",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.177-print-first-and-last-digits-of-a-number",
+      "lastSolvedAt": "2026-12-25T11:13:40.613Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-25T11:13:34.343Z"
+  "lastSynced": "2026-12-25T11:13:40.613Z"
 }
