@@ -169,8 +169,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.179-frequency-of-each-digit-in-a-number",
       "lastSolvedAt": "2026-12-25T11:13:45.011Z"
+    },
+    "Q0.181": {
+      "questionId": "Q0.181",
+      "title": "Check Palindrome Number",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.181-check-palindrome-number",
+      "lastSolvedAt": "2026-12-25T11:13:49.445Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-25T11:13:45.011Z"
+  "lastSynced": "2026-12-25T11:13:49.445Z"
 }
