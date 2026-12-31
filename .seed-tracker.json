@@ -221,8 +221,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.321-valid-anagram",
       "lastSolvedAt": "2026-12-31T03:14:19.330Z"
+    },
+    "Q0.227": {
+      "questionId": "Q0.227",
+      "title": "Reverse Second Half of Array",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.227-reverse-second-half-of-array",
+      "lastSolvedAt": "2026-12-31T15:18:17.781Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-31T03:14:19.330Z"
+  "lastSynced": "2026-12-31T15:18:17.781Z"
 }
